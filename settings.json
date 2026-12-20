@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "DarkZyroxBot1.0",
-    "port": 27778,
+    "ip": "Toslim01.aternos.me",
+    "port": 11605,
     "version": "1.20.1",
     "try-creative": false
   },
