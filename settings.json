@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Toslim01.aternos.me",
+    "ip": "PerzaanSMP.aternos.me",
     "port": 11605,
-    "version": "1.20.1",
+    "version": "1.24.1",
     "try-creative": false
   },
   "position": {
